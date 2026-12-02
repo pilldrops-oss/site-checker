@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "template": "web-scraper",
+  "setup": ["pip install -q beautifulsoup4"],
+  "start": "python3 app.py",
+  "port": 8000
+}
